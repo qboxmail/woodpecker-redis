@@ -9,3 +9,5 @@ COPY . .
 RUN go build -v -o /usr/local/bin/app ./...
 
 ENTRYPOINT ["/usr/local/bin/app"]
+
+LABEL org.opencontainers.image.source=https://github.com/qboxmail/woodpecker-redis
